@@ -5,8 +5,8 @@ import numpy as np
 import math
 from _connections import connections
 
-E = 2*(10**11)
-A = 0.001
+E = float(input("Enter Modulus of Elasticity (in GPa): "))*(10**9)  # Pa
+A = float(input("Enter Cross-Sectional Area (in m^2): "))  # m^2
 
 # Read the CSV file
 df = pd.read_csv("truss.csv")
