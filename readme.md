@@ -6,7 +6,7 @@ This project performs a structural analysis of a truss system using the finite e
 - I do not understand structural engineering deeply, so the implementation may have inaccuracies or simplifications.
 - This code may not handle all cases and may lead to errors for complex truss systems. Please review and modify the code as necessary for your specific use case.
 - I have provided 3 trusses and their connections in the `_connections.py` file. You can modify this file to analyze different truss configurations. 
-![trusses](https://ibb.co/270DFB8g)
+![trusses](https://i.ibb.co/270DFB8g/IMG-0912.jpg)
 
 ## How to use
 1. Ensure you have Python installed on your system.
